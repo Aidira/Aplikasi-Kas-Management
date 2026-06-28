@@ -1,0 +1,9 @@
+*.db
+*.h5
+*.xlsx
+*.csv
+!prediksi_lstm.csv
+__pycache__/
+*.pyc
+.venv/
+venv/
